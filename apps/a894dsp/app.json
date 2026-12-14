@@ -1,0 +1,25 @@
+{
+  "id": "a894dsp",
+  "title": "A894DSP",
+  "description": "Axton A894DSP: master volume and input source from the head unit, over Bluetooth LE",
+  "version": "0.1.0",
+  "vendor": "custom",
+  "loggingId": "OAD1",
+  "iconGlyph": "DSP",
+  "mguHmi": ["ID7"],
+  "requires": { "idrive7-renderd": "2.1.18", "mgu-inputgate": "1.1.0", "a894dsp-bridge": "0.1.0" },
+  "signals": {},
+  "screens": [
+    {
+      "name": "MAIN",
+      "kind": "canvas",
+      "title": "A894DSP",
+      "buttons": [
+        ["BTN_VDN", "Vol -"],
+        ["BTN_VUP", "Vol +"],
+        ["BTN_SRC", "Source"],
+        ["BTN_READ", "Read"]
+      ]
+    }
+  ]
+}
